@@ -1,0 +1,8 @@
+{
+  "title": "UEBA Risk Score",
+  "targets": [
+    {
+      "rawSql": "SELECT analysed_at, risk_score FROM logistique.ueba_scores"
+    }
+  ]
+}
